@@ -50,7 +50,7 @@ console.log(getTextLength ("არგენტინა"));
 
 ### 2.2 სტრიქონის გამთავრულება
 
-დაასრულეთ ფუნქცია textInUpperCase ისე, რომ მასზე გადაცემული text სტრიქონი  გამთავრულებული დააბრუნოს.
+დაასრულეთ ფუნქცია `textInUpperCase `ისე, რომ მასზე გადაცემული `text `სტრიქონი  გამთავრულებული დააბრუნოს.
 
 ```js
 /**
@@ -67,7 +67,7 @@ console.log(textInUpperCase("George"));
 
 ### 2.3 სტრიქონის ასოების დაპატარავება
 
-დაასრულეთ ფუნქცია textInLowerCase ისე, რომ მასზე გადაცემული text სტრიქონის ასოები დაპატარავებული დააბრუნოს.
+დაასრულეთ ფუნქცია `textInLowerCase `ისე, რომ მასზე გადაცემული `text `სტრიქონის ასოები დაპატარავებული დააბრუნოს.
 
 ```js
 /**
@@ -82,9 +82,9 @@ console.log(textInLowerCase("Anastasia"));
 console.log(textInLowerCase("ARGENTINA"));
 ```
 
-### 2.4პირველი ასონიშნის აღება
+### 2.4 პირველი ასონიშნის აღება
 
-დაასრულეთ ფუნქცია getFirstChar ისე, რომ დააბრუნოს მასზე გადაცემული text-ის პირველი ასონიშანი.
+დაასრულეთ ფუნქცია `getFirstChar `ისე, რომ დააბრუნოს მასზე გადაცემული `text`-ის პირველი ასონიშანი.
 
 ```js
 /**
@@ -93,8 +93,59 @@ console.log(textInLowerCase("ARGENTINA"));
 function getFirstChar(text){
     return ;
 }
-
+```js
 // ფუნქციის მარტივი გამოყენება
 console.log(getFirstChar("გიორგი"));
 console.log(getFirstChar("ამსტერდამი"));
 ```
+
+### 2.5 ბოლო ასონიშნის აღება
+
+დაასრულეთ ფუნქცია getLastChar ისე, რომ დააბრუნოს მასზე გადაცემული text-ის ბოლო ასონიშანი.
+
+```js
+/**
+ * @param {string} text
+ */
+function getLastChar(text){
+    return ;
+}
+
+// ფუნქციის მარტივი გამოყენება
+console.log(getLastChar("მზე"));
+console.log(getLastChar("პარიზი"));
+```
+
+### 2.6 გამოტოვეთ პირველი ასონიშანი
+
+დაასრულეთ ფუნქცია `skipFirstChar `ისე, რომ დააბრუნოს მასზე გადაცემული `text`-ის ყველა ასონიშანი პირველის გარდა.
+
+```js
+/**
+ * @param {string} text
+ */
+function skipFirstChar(text){
+    return text.subscript(1);
+}
+
+// ფუნქციის მარტივი გამოყენება
+console.log(text.skipFirstChar("ხპარიზი"));
+```
+
+### 2.7 ქვესტრიქონი
+
+დაასრულეთ ფუნქცია getFiveChars ისე, რომ დააბრუნოს მასზე გადაცემული text-ის ექვსი ასონიშნი დაწყებული მე-2 ასონიშანიდან.
+
+```js
+/**
+ * @param {string} text
+ */
+function getFiveChars(text){
+    return text.subscript(1,7);
+}
+
+// ფუნქციის მარტივი გამოყენება
+console.log(text.getFiveChars("ტანმოვარჯიშე"));
+```
+
+
