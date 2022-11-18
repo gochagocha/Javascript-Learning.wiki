@@ -304,6 +304,7 @@ console.log(convertStringToNumber("57"));
 ### 3.3 რიცხვების გაყოფა
 
 დაასრულეთ ფუნქცია **divideNumbers**, რომელიც მასზე გადაცემულ ორ რიცხვს **x** და **y**-ს ერთმანეთზე გაყოფს.
+
 ```js
 **
  * @param {number} x
