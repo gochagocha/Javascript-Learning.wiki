@@ -101,7 +101,7 @@ console.log(getFirstChar("ამსტერდამი"));
 
 ### 2.5 ბოლო ასონიშნის აღება
 
-დაასრულეთ ფუნქცია getLastChar ისე, რომ დააბრუნოს მასზე გადაცემული text-ის ბოლო ასონიშანი.
+დაასრულეთ ფუნქცია `getLastChar `ისე, რომ დააბრუნოს მასზე გადაცემული `text`-ის ბოლო ასონიშანი.
 
 ```js
 /**
@@ -134,7 +134,7 @@ console.log(text.skipFirstChar("ხპარიზი"));
 
 ### 2.7 ქვესტრიქონი
 
-დაასრულეთ ფუნქცია getFiveChars ისე, რომ დააბრუნოს მასზე გადაცემული text-ის ექვსი ასონიშნი დაწყებული მე-2 ასონიშანიდან.
+დაასრულეთ ფუნქცია `getFiveChars `ისე, რომ დააბრუნოს მასზე გადაცემული `text`-ის ექვსი ასონიშნი დაწყებული მე-2 ასონიშანიდან.
 
 ```js
 /**
@@ -148,4 +148,83 @@ function getFiveChars(text){
 console.log(text.getFiveChars("ტანმოვარჯიშე"));
 ```
 
+### 2.8 სტრიქონების კონკეტენაცია (გაერთიანება)
 
+დაასრულეთ ფუნქცია `concatStrings`ისე, რომ დააბრუნოს მასზე გადაცემული `firstString` და `lastString` სტრიქონების გაერთიანებით მიღებული სტრიქონი
+
+```js
+/**
+ * @param {string} firstString
+ * @param {string} lastString
+ */
+function concatStrings(firstString, lastString){
+    return firstString + lastString;
+}
+
+// ფუნქციის მარტივი გამოყენება
+console.log(text.concatStrings("დედას ", "გეფიცები" ));
+```
+
+
+### 2.9 სტრიქონის ინტერპოლაცია
+
+დაასრულეთ ფუნქცია `sayHi `ისე, რომ ჩააინტერპოლიროს მასზე გადაცემული `name `ცვლადი სტრიქონში "გამარჯობა name"
+
+```js
+/**
+ * @param {string} name
+ */
+function sayHi(name){
+    return `გამარჯობა ${name}`;
+}
+
+// ფუნქციის მარტივი გამოყენება
+console.log(sayHi("ბონდო"));
+```
+
+### 2.10 სტრიქონის ინტერპოლაცია ვრცლად
+
+დაასრულეთ ფუნქცია `getFullName `ისე, რომ ინტერპოლაციის გამოყენებით დააბრუნოს ადამიანის სახელი და გვარი 
+
+```js
+/**
+ * @param {string} firstName
+ * @param {string} lastName
+ */
+function getFullName(firstName, lastName){
+    return `${ firstName } ${ lastName }`;
+}
+
+// ფუნქციის გამოყენება
+console.log(getFullName("ბონდო", "დევდარიანი"));
+```
+
+### 2.11 მრავალხაზიანი სტრიქონი 
+
+დაასრულეთ ფუნქცია `getMultilineText `ისე, რომ დააბრუნოს მრავალხაზიანი სტრიქონი. თქვენ ახალა ხაზზე უნდა დაამატოთ ახალი ხაზი  "ძალიან მაგარია!"
+
+```js
+function getMultilineText() {
+    return `Template strings 
+    are so powerful!`;
+}
+
+//ფუნქციის გამოყენება
+console.log(getMultilineText());
+```
+სიტყვის პირველი ასოს გამთავრულება
+
+დაასრულეთ ფუნქცია capitalizeWord ისე, რომ მასზე გადაცემული word არგუმენტის პირველი ასო გაამთავრულებული, ხოლო დანარჩენი ასოები დაპატარავებულები დააბრუნოს. 
+ეს მეთოდი JavaScript-ში არ არსებობს, ასე რომ თქვენ მოგიწევთ მისი შექმნა. მოგიყვანთ სიტყვის პირველი ასოს გამთავრულების მაგალითს: "gEorGe" უნდა შეიცვალოს "George"-თი 
+
+/**
+ * @param {string} word
+ */
+function capitalizeWord(word){
+    return word[0].toUpperCase() + word.substring(1).toLowerCase();
+}
+
+//ფუნქციის გამოყენება
+console.log(capitalizeWord ("ann")); //Ann
+console.log(capitalizeWord ("tbilisi")); //Tbilisi
+console.log(capitalizeWord ("suBmarinE")); //Submarine
