@@ -215,7 +215,235 @@ function canRecruited(age){
         return age >= 20;
 }
 ```
+## 6. მასივები I
+### 6.1 ცარიელი მასივი
+```js
+function getEmptyArray(){
+    return ;
+}
+```
+### 6.2 ელემენტების რაოდენობა მასივში
+```js
+function getNumOfComponents(components){
+    return components.length;
+}
 
+```
+
+
+### 6.3 ელემენტების დამატება მასივში
+
+```js
+function addBoll(toys){ 
+	return;
+}
+```
+
+### 6.4 რაიმე ელემენტის დამატება მასივში
+```js
+function addToy(toys, toy){
+	return ;
+}
+```
+
+### 6.5 მასივის პირველი  ელემენტის მიღება
+```js
+function getFirstToy(toys){
+	return ;
+}
+```
+
+
+### 6.6 მასივის ბოლო  ელემენტის მიღება
+```js
+function getLastToy(toys){
+	return ;
+}
+```
+
+### 6.7 მასივის ელემენტების ციკლით გავლა
+```js
+function loopThroughComponents(components){
+
+}
+```
+
+### 6.8 მასივის ელემენტების ციკლით გავლა და ცვლადის მნიშვნელობის დაბრუნება
+```js
+function loopThenGetItem(components){
+
+    return ;
+}
+```
+
+
+### 6.9 გამოთვალეთ ყველა ფასის ჯამი
+
+```js
+function sumPrices(prices){
+    return ;
+}
+```
+
+### 6.10 გამოთვალეთ ყველა უარყოფითი რიცხვის ჯამი
+
+```js
+function sumNegativeNums(nums){
+    return ;
+}
+
+```
+
+### 6.11 გამოთვალეთ ყველა ლუწი რიცხვის ჯამი
+
+```js
+function sumEvenNums(nums){
+    return ;
+}
+``` 
+
+### 6.12 გამოთვალეთ ყველა კენტი რიცხვის ჯამი
+```js
+function sumOddNums(nums){
+    return ;
+}
+```
+
+### 7. ისრული ფუნქციები
+### 7.1 ნაგულისხმევი არგუმენტები
+
+დაასრულეთ ფუნქცია **telmeHi** ისე, რომ დააბრუნოს **Hi** და მას მიაყოლოს არგუმენტად გადაცემული **name**-ის მნიშვნელობა. თუ **name**-ი არ გადაეცემა ფუნქციას, ნაგულისხმევი არგუმენტი იყოს **Guys** 
+```js
+/**
+ * პარამეტრი name {string} 
+ */ 
+
+function telmeHi(name){
+    return ;
+}
+
+//ფუნქციის გამოყენება
+console.log(telmeHi("მიშა")) ; // გამოტანს Hi მიშა
+console.log(telmeHi()) ;       // გამოიტანს Hi Guys
+```
+
+### 7.2 სიიდან ფეხბურთელთა გამოტანა კონსოლზე
+
+დაასრულეთ ფუნქცია **soccersToConsole** ისე, რომ კონსოლზე გამოიტანოს ფუნქციაზე გადაცემული ფეხბურთელთა სიიდან ყოველი ფეხბურთელი. ცარიელი სიის შემთხვევაში ფუნქცია იქრეშება, გაფიქსეთ ეს ბაგი ნაგულისხმევი არგუმენტის გამოყენებით. არ გამოიყენოთ if ოპერატორი.
+ 
+```js
+/**
+ * @param {soccers[]} string
+ */
+function soccersToConsole(soccers) {
+    soccers.forEach(function(soccer) {
+        console.log(soccer);
+    });
+}
+
+//ფუნქციის გამოყენება
+soccersToConsole(['მესი', 'მარადონა', 'კვარაცხელია']) // გამოაქვს სიის ყოველი წევრი კონსოლზე
+logUserIds(); // არ იქრეშება
+```
+გაფიქსვის შემდეგ:
+function soccersToConsole(soccers = []) {
+    soccers.forEach(function(soccer) {
+        console.log(soccer);
+    });
+
+
+
+### 7.3 ისრული ფუნქცია 
+
+გადააკეთეთ წარმოდგენილი multiplication ფუნქცია ისრულ ფუნქციად. შეინარჩუნეთ მისი სახელიც და ლოგიკაც.
+
+const multiplication = function (x, y){
+    return x * y;
+}
+
+
+// გადაკეთების შემდეგ 
+const multiplication = (x, y) => {
+    return x * y;
+}
+
+
+//ფუნქციის გამოყენება
+multiplication(7, 9); // 63
+
+
+### 7.4 ისრული ფუნქცია squared 
+
+განსაზღვრეთ ისრული ფუნქცია **squared**, რომელიც დააბრუნებს მასზე გადაცემული არგუმენტის კვადრულ მნიშვნელობას.
+
+/**
+ * პარამეტრი a {number} 
+ */
+
+
+// ფუნქციია დაწერის შემდეგ
+Const squared = (a) => {
+    return a * a;
+}
+
+//ფუნქციის გამოყენება
+console.log(squared(9)) ; // დააბრუნებს 81
+
+
+
+
+### 7.5 ციკლში ისრული ფუნქცია 
+
+წარმოდგენილ მაგალითში .forEach-ში გამოყენებული ფსევდო ფუნქცია გადააკეთეთ ისრულ ფუნქციად
+
+/**
+ * პარამეტრი components {array}
+იყო
+function loopThroughComponents(components){
+    components.forEach(function(component) {
+        console.log(component);
+    });
+}
+ */
+
+function loopThroughComponents(components){
+    components.forEach((component) => {
+        console.log(component);
+    });
+}
+
+//ფუნქციის გამოყენება
+loopThroughComponents(["ანა", "ნიკა", "ქეთი"]);
+
+
+
+
+
+
+
+
+
+
+
+დავალება
+ისრული ფუნქცია priceSum
+
+განსაზღვრეთ ისრული ფუნქცია priceSum, რომელიც დააბრუნებს მასზე გადაცემული ფასების მასივის ჯამს.
+
+/**
+ * პარამეტრი prices {array} 
+ */
+
+const priceSum = (prices) => {
+    let sum = 0;
+    prices.forEach((price) => {
+        sum += price;             //sum = sum + price
+    });
+    return sum;
+}
+
+//ფუნქციის გამოყენება
+console.log(priceSum ([25, 0, 53, 107])) ; // დააბრუნებს 185
 
 
 
