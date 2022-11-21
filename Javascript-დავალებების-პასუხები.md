@@ -2,14 +2,14 @@
 ### 1.1 ჯამი
 ```js
 function sum(x, y){
-    return ;
+    return x + y;
 }
 ```
 
 ### 1.2 ნამრავლი
 ```js
 function multiply(x, y){
-    return ;
+    return x * y;
 }
 ```
 
@@ -18,14 +18,14 @@ function multiply(x, y){
 ```js
 
 function getTextLength(text){
-    return ;
+    return text.length;
 }
 ```
 
 ### 2.2 სტრიქონის გამთავრულება
 ```js
 function textInUpperCase(text){
-    return ;
+    return text.toUpperCase();
 }
 ```
 
@@ -33,7 +33,7 @@ function textInUpperCase(text){
 
 ```js
 function textInLowerCase(text){
-    return ;
+    return name.toLowerCase() 
 }
 ```
 
@@ -41,7 +41,7 @@ function textInLowerCase(text){
 
 ```js
 function getFirstChar(text){
-    return ;
+    return text[0];
 }
 ```
 
@@ -49,14 +49,14 @@ function getFirstChar(text){
 
 ```js
 function getLastChar(text){
-    return ;
+    return text[name.length-1];
 }
 ```
 
 ### 2.6 გამოტოვეთ პირველი ასონიშანი
 ```js
 function skipFirstChar(text){
-    return ;
+    return text.subscript(1);
 }
 ```
 
@@ -64,14 +64,14 @@ function skipFirstChar(text){
 
 ```js
 function getFiveChars(text){
-    return ;
+    return text.subscript(1,7);
 }
 ```
 
 ### 2.8 სტრიქონების კონკეტენაცია (გაერთიანება)
 ```js
 function concatStrings(firstString, lastString){
-    return ;
+    return firstString + lastString;
 }
 ```
 
@@ -79,21 +79,22 @@ function concatStrings(firstString, lastString){
 ### 2.9 სტრიქონის ინტერპოლაცია
 ```js
 function sayHi(name){
-    return ;
+    rreturn `გამარჯობა ${name}`;
 }
 ```
 
 ### 2.10 სტრიქონის ინტერპოლაცია ვრცლად
 ```js
 function getFullName(firstName, lastName){
-    return ;
+    return `${ firstName } ${ lastName }`;
 }
 ```
 
 ### 2.11 მრავალხაზიანი სტრიქონი 
 ```js
 function getMultilineText() {
-    return `ეს ფილმი`;
+    return `ეს ფილმი
+ძალიან მაგარია`;
 }
 ```
 
@@ -101,14 +102,14 @@ function getMultilineText() {
 
 ```js
 function capitalizeWord(word){
-    return ;
+    return txt[0].toUpperCase() + txt.substring(1).toLowerCase();
 }
 ```
 
 ### 2.13 ცარიელი სიმბოლოების წაშლა სტრიქონიდან
 ```js
 function removeExtraSpaces(txt){
-    return ;
+    return txt.trim();
 }
 ```
 
@@ -116,7 +117,7 @@ function removeExtraSpaces(txt){
 
 ```js
 function tbilisiIsFirstWord(text){
-        return ;
+        return text.startsWith("თბილისი");
 }
 ```
 
@@ -126,7 +127,7 @@ function tbilisiIsFirstWord(text){
 ### 3.1 რიცხვის გადაქცევა სტრიქონად 
 ```js
 function convertNumToString(num){
-    return ;
+    return Number.parseInt(num, 10);
 }
 ```
 
@@ -134,7 +135,7 @@ function convertNumToString(num){
 ### 3.2 სტრიქონი გადაქცევა რიცხვად
 ```js
 function convertStringToNum(string){
-    return ;
+    return Number.parseInt(string, 10);
 }
 ```
 
@@ -142,14 +143,14 @@ function convertStringToNum(string){
 
 ```js
 function divideNumbers(x, y){
-    return ;
+    return x / y;
 }
 ```
 
 ### 3.4 განაყოფის ნაშთი
 ```js
 function divisionRemainder(x, y){
-    return ;
+    return a % b;
 }
 ```
 
@@ -157,14 +158,14 @@ function divisionRemainder(x, y){
 
 ```js
 function isEven(a){
-    return ;
+    return a % 2 === 0;
 }
 ```
 
 ### 3.6 კენტი რიცხვის დადგენა
 ```js
 function isOdd(a){
-    return ;
+    return a % 2 === 1;
 }
 ```
 
@@ -174,12 +175,9 @@ function isOdd(a){
 ### 4.1 ცვლადის გამოცხადება
 ```js
 function defineVariable(){
-    //გამოაცხადეთ ცვლადი counter მნიშვნელობით 0
-
-    //განახორციელეთ მისი ინკრემენტირება 
-
-    //ბოლოს დააბრუნეთ მისი მნიშვნელობა
-
+     let counter = 0;
+     counter++;
+     return counter;
 }
 ```
 
@@ -187,7 +185,7 @@ function defineVariable(){
 
 ```js
 function defineVariable(){
-    //გამოაცხადეთ ცვლადი hightLimit მნიშვნელობით 270
+    const hightLimit = 270;
 }
 ```
 
@@ -205,7 +203,8 @@ function canRecruited(age){
 
 ```js
 function canRecruited(age){
-
+    if (age >= 20){
+        return true;
 }
 ```
 
@@ -215,11 +214,17 @@ function canRecruited(age){
         return age >= 20;
 }
 ```
+
+
 ## 6. მასივები I
 ### 6.1 ცარიელი მასივი
 ```js
 function getEmptyArray(){
-    return ;
+    if (age >= 20){
+        return true;
+    } else {
+        return false;
+    }
 }
 ```
 ### 6.2 ელემენტების რაოდენობა მასივში
