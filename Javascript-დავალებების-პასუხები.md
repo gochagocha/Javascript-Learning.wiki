@@ -312,139 +312,26 @@ function sumOddNums(nums){
 ### 7. ისრული ფუნქციები
 ### 7.1 ნაგულისხმევი არგუმენტები
 
-დაასრულეთ ფუნქცია **telmeHi** ისე, რომ დააბრუნოს **Hi** და მას მიაყოლოს არგუმენტად გადაცემული **name**-ის მნიშვნელობა. თუ **name**-ი არ გადაეცემა ფუნქციას, ნაგულისხმევი არგუმენტი იყოს **Guys** 
 ```js
-/**
- * პარამეტრი name {string} 
- */ 
-
 function telmeHi(name){
     return ;
 }
-
-//ფუნქციის გამოყენება
-console.log(telmeHi("მიშა")) ; // გამოტანს Hi მიშა
-console.log(telmeHi()) ;       // გამოიტანს Hi Guys
 ```
 
 ### 7.2 სიიდან ფეხბურთელთა გამოტანა კონსოლზე
-
-დაასრულეთ ფუნქცია **soccersToConsole** ისე, რომ კონსოლზე გამოიტანოს ფუნქციაზე გადაცემული ფეხბურთელთა სიიდან ყოველი ფეხბურთელი. ცარიელი სიის შემთხვევაში ფუნქცია იქრეშება, გაფიქსეთ ეს ბაგი ნაგულისხმევი არგუმენტის გამოყენებით. არ გამოიყენოთ if ოპერატორი.
  
 ```js
-/**
- * @param {soccers[]} string
- */
-function soccersToConsole(soccers) {
-    soccers.forEach(function(soccer) {
-        console.log(soccer);
-    });
-}
-
-//ფუნქციის გამოყენება
-soccersToConsole(['მესი', 'მარადონა', 'კვარაცხელია']) // გამოაქვს სიის ყოველი წევრი კონსოლზე
-logUserIds(); // არ იქრეშება
-```
-გაფიქსვის შემდეგ:
 function soccersToConsole(soccers = []) {
     soccers.forEach(function(soccer) {
         console.log(soccer);
     });
+```
 
 
-
-### 7.3 ისრული ფუნქცია 
-
-გადააკეთეთ წარმოდგენილი multiplication ფუნქცია ისრულ ფუნქციად. შეინარჩუნეთ მისი სახელიც და ლოგიკაც.
-
-const multiplication = function (x, y){
-    return x * y;
-}
-
-
-// გადაკეთების შემდეგ 
+### 7.3 ისრული ფუნქცია
+```js 
 const multiplication = (x, y) => {
     return x * y;
 }
-
-
-//ფუნქციის გამოყენება
-multiplication(7, 9); // 63
-
-
-### 7.4 ისრული ფუნქცია squared 
-
-განსაზღვრეთ ისრული ფუნქცია **squared**, რომელიც დააბრუნებს მასზე გადაცემული არგუმენტის კვადრულ მნიშვნელობას.
-
-/**
- * პარამეტრი a {number} 
- */
-
-
-// ფუნქციია დაწერის შემდეგ
-Const squared = (a) => {
-    return a * a;
-}
-
-//ფუნქციის გამოყენება
-console.log(squared(9)) ; // დააბრუნებს 81
-
-
-
-
-### 7.5 ციკლში ისრული ფუნქცია 
-
-წარმოდგენილ მაგალითში .forEach-ში გამოყენებული ფსევდო ფუნქცია გადააკეთეთ ისრულ ფუნქციად
-
-/**
- * პარამეტრი components {array}
-იყო
-function loopThroughComponents(components){
-    components.forEach(function(component) {
-        console.log(component);
-    });
-}
- */
-
-function loopThroughComponents(components){
-    components.forEach((component) => {
-        console.log(component);
-    });
-}
-
-//ფუნქციის გამოყენება
-loopThroughComponents(["ანა", "ნიკა", "ქეთი"]);
-
-
-
-
-
-
-
-
-
-
-
-დავალება
-ისრული ფუნქცია priceSum
-
-განსაზღვრეთ ისრული ფუნქცია priceSum, რომელიც დააბრუნებს მასზე გადაცემული ფასების მასივის ჯამს.
-
-/**
- * პარამეტრი prices {array} 
- */
-
-const priceSum = (prices) => {
-    let sum = 0;
-    prices.forEach((price) => {
-        sum += price;             //sum = sum + price
-    });
-    return sum;
-}
-
-//ფუნქციის გამოყენება
-console.log(priceSum ([25, 0, 53, 107])) ; // დააბრუნებს 185
-
-
-
+```
 
